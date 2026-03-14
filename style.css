@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Maletsuyane Braai Festival</title>	
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<style>
+	
+body{
+font-family: Arial;
+background-color: #f4f4f4;
+text-align: center;
+}
+
+nav{
+background-color: darkred;
+padding: 12px;
+}
+
+nav a{
+color: white;
+margin: 15px;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a:hover{
+color: yellow;	
+}
+
+h1{
+color: darkred;	
+}
+
+table{
+margin: auto;
+background: white;
+}
+
+</style>
